@@ -20,20 +20,10 @@ We create student teams that participate in **national and international tournam
 
 #### What We Do
 
-- 🏆 **Competitive Teams** — Participate in national and international esports tournaments
+- 🏆 **Competitive teams** — Participate in national and international esports tournaments
 - 🎉 **Events & Competitions** — Organize both online and offline gaming events
-- 🤝 **Community Building** — Bring together students from different faculties and academic years
-- 🌐 **University Network** — Develop relationships with other university esports associations
-- 📚 **Training & Education** — Organize events for students interested in entering the world of E-sports
-
-### 🏅 Events & Competitions Record
-
-| Event | Year |
-|-------|------|
-| GSport League | 2023 |
-| Amazon University E-Sports | 2023 |
-| In-house Yu-Gi-Oh! Tournament | 2025 |
-| Synergie Rocket League Cup | 2025 |
+- 🤝 **Community building** — Bring together students from different faculties and academic years
+- 🌐 **University network** — Develop relationships with other university esports associations
 
 ### 🔗 Connect With Us
 
@@ -62,20 +52,10 @@ Creiamo team studenteschi che partecipano a **tornei e competizioni nazionali e 
 
 #### Cosa Facciamo
 
-- 🏆 **Team Competitivi** — Partecipiamo a tornei esports nazionali e internazionali
-- 🎉 **Eventi e Competizioni** — Organizziamo eventi gaming online e offline
-- 🤝 **Community Building** — Uniamo studenti di diverse facoltà e anni accademici
-- 🌐 **Network Universitario** — Sviluppiamo relazioni con altre associazioni esports universitarie
-- 📚 **Formazione** — Organizziamo eventi per studenti interessati a entrare nel mondo degli E-sports
-
-### 🏅 Albo degli Eventi e Competizioni
-
-| Evento | Anno |
-|--------|------|
-| GSport League | 2023 |
-| Amazon University E-Sports | 2023 |
-| Torneo interno di Yu-Gi-Oh! | 2025 |
-| Synergie Rocket League Cup | 2025 |
+- 🏆 **Team competitivi** — Partecipiamo a tornei esports nazionali e internazionali
+- 🎉 **Eventi e competizioni** — Organizziamo eventi gaming online e offline
+- 🤝 **Community building** — Uniamo studenti di diverse facoltà e anni accademici
+- 🌐 **Network universitario** — Sviluppiamo relazioni con altre associazioni esports universitarie
 
 ### 🔗 Seguici
 
